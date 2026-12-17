@@ -266,7 +266,7 @@ I went to Policies to create a new one.
 
 ![Policies page](images/photo-51.png)
 
-I chose Expression Policy, which uses a bit of Python code to check something.
+I chose Expression Policy, which uses a bit of Python code to check something. Which was provided in the lab.
 
 ![Expression Policy](images/photo-52.png)
 
